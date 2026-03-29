@@ -1,59 +1,62 @@
 # 🎨 MuseumVerse – Immersive 3D Virtual Museum
 
-MuseumVerse is a game-like, interactive 3D virtual museum built for the web. It allows users to walk through a digital gallery using first-person controls, explore artworks, and receive guided assistance through an integrated chatbot.
+MuseumVerse is a game-like, interactive 3D virtual museum where users can walk through a digital gallery, explore artworks, and interact with paintings in a realistic environment.
 
 ---
 
 ## 🚀 Features
 
 * 🧭 First-person navigation using **mouse + WASD controls**
-* 🎮 Game-like movement system for realistic exploration
-* 🏛️ Fully immersive 3D virtual museum environment
-* 🤖 Chatbot to guide users and answer navigation-related queries
-* 📍 Location-based assistance (e.g., directions to specific paintings)
-* 🖼️ Interactive paintings with detailed information on click
-* ⚡ Smooth animations and transitions using GSAP
-* 🌐 Seamless navigation between homepage and gallery
+* 🎮 Game-like movement for realistic exploration
+* 🏛️ Immersive 3D museum environment
+* 🤖 Chatbot to guide users and answer queries
+* 📍 Location-based assistance for artworks
+* 🖼️ Clickable paintings with detailed information
+* ⚡ Smooth animations and transitions
 
 ---
 
 ## 🧠 Concept
 
-Unlike traditional websites that display artworks in cards or grids, MuseumVerse focuses on delivering a **real-world museum experience inside the browser**.
-
-Users can:
-
-* Walk through the gallery
-* Look around freely
-* Discover paintings naturally
-* Interact with artworks just like in a real museum
+Instead of traditional card-based layouts, this project delivers a **real-world museum experience inside the browser**, allowing users to explore naturally.
 
 👉 *“Not a website, an experience.”*
 
 ---
 
-## 🛠️ Tech Stack
-
-* **Frontend:** React, Vite
-* **3D Rendering:** Three.js, @react-three/fiber, @react-three/drei
-* **State Management:** Zustand
-* **Animations:** GSAP
-* **Routing:** React Router
-* **Chatbot Integration:** Groq API
-
----
-
 ## 🎮 Controls
 
-* **Mouse Movement** → Look around
-* **W / A / S / D** → Move forward, left, backward, right
-* **Click on Paintings** → View detailed information
+* **Mouse** → Look around
+* **W / A / S / D** → Move
+* **Click** → View painting details
 
 ---
 
 ## 📸 Screenshots
 
+### 🏠 Home Page
 
+![Home](ss/home.png)
 
+### 🤖 Chatbot
 
+![Chatbot](ss/chatbot.png)
 
+### 🏛️ Museum View
+
+![Museum](ss/museum.png)
+
+### 🖼️ Painting Details
+
+![Details](ss/m2.png)
+
+---
+
+## 🛠️ Tech Stack
+
+* React, Vite
+* Three.js, React Three Fiber, Drei
+* Zustand
+* GSAP
+* React Router
+* Groq API
