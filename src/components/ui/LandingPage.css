@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-main: #0f0f10;
+  --bg-alt: #17181a;
+  --text-primary: #ffffff;
+  --text-secondary: #9a9aa0;
+  --accent: #bfa37a; /* Gold Accent */
+  --border: rgba(255, 255, 255, 0.1);
+  --max-width: 1200px;
+}
+
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* --- Navbar (Fully Transparent) --- */
+.p-nav {
+  position: fixed;
+  top: 0; 
+  width: 100%;
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  background: transparent; 
+  z-index: 1000;
+  transition: background 0.3s ease;
+}
+
+.p-nav-content {
+  width: 100%;
+  max-width: var(--max-width);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.p-logo {
+  font-size: 18px;
+  letter-spacing: 8px;
+  font-weight: 500;
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.p-nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.p-nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-right: 40px;
+  font-weight: 400;
+  transition: opacity 0.3s;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.p-nav-links a:hover {
+  opacity: 0.7;
+}
+
+.p-btn-nav {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  color: #fff;
+  padding: 10px 24px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+.p-btn-nav:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* --- Hero Section (Clear Image) --- */
+.p-hero {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  background-image: url('/assets/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Optional: Halka sa bottom gradient taaki next section smooth lage */
+.p-hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 20%;
+  background: linear-gradient(to top, var(--bg-main), transparent);
+}
+
+.p-hero-content {
+  max-width: 850px;
+  z-index: 2;
+  animation: fadeIn 1.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.p-hero-heading {
+  font-size: 64px; /* Big & Bold */
+  font-weight: 400;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  letter-spacing: -2px;
+  color: #ffffff;
+  /* Double shadow for maximum clarity on busy paintings */
+  text-shadow: 0 4px 15px rgba(0,0,0,0.4), 0 0 40px rgba(0,0,0,0.2);
+}
+
+.p-hero-subtext {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin-bottom: 40px;
+  font-weight: 300;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.p-btn-accent {
+  background: var(--accent);
+  color: #000;
+  border: none;
+  padding: 18px 45px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.p-btn-accent:hover {
+  transform: translateY(-5px);
+  background: #d4b48b;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* --- Content Sections --- */
+.p-section { 
+  padding: 140px 40px; 
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  background: var(--bg-main);
+}
+
+.p-bg-alt { background-color: var(--bg-alt); }
+
+.p-container-narrow { 
+  max-width: 700px; 
+  text-align: center; 
+}
+
+.p-section-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  color: var(--accent);
+  margin-bottom: 30px;
+  display: block;
+}
+
+.p-section-heading {
+  font-size: 40px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  letter-spacing: -1px;
+}
+
+.p-body-text {
+  font-size: 17px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+/* --- Grid --- */
+.p-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 80px;
+  width: 100%;
+  max-width: var(--max-width);
+}
+
+.p-grid-item { 
+  text-align: left; 
+  padding: 50px; 
+  border: 1px solid var(--border); 
+  transition: all 0.4s ease; 
+}
+
+.p-grid-item:hover { 
+  background: rgba(255,255,255,0.03); 
+  border-color: var(--accent);
+}
+
+.p-step-num { 
+  font-size: 12px; 
+  color: var(--accent); 
+  margin-bottom: 30px; 
+  display: block; 
+  letter-spacing: 2px;
+}
+
+.p-item-title { 
+  font-size: 20px; 
+  font-weight: 400; 
+  margin-bottom: 15px; 
+}
+
+.p-item-text { 
+  font-size: 15px; 
+  color: var(--text-secondary); 
+  line-height: 1.6; 
+}
+
+/* --- Footer --- */
+.p-footer { 
+  padding: 100px 40px 40px; 
+  border-top: 1px solid var(--border); 
+  background: var(--bg-main);
+}
+
+.p-footer-content {
+  max-width: var(--max-width);
+  margin: 0 auto 60px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.p-footer-brand { letter-spacing: 6px; font-size: 16px; font-weight: 500; }
+.p-footer-legal span { font-size: 13px; color: var(--text-secondary); margin-left: 40px; cursor: pointer; }
+.p-copyright { font-size: 12px; color: #444; text-align: center; letter-spacing: 1px; }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .p-hero-heading { font-size: 48px; }
+  .p-grid { grid-template-columns: 1fr; }
+  .p-nav-links { display: none; }
+}
